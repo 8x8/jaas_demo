@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: jaas_demo
+  description: "Embed video meetings in your website, iOS app or Android app."
+  labels:
+    8x8.com/customer-impact: "false"
+  annotations:
+    github.com/project-slug: 8x8/jaas_demo
+spec:
+  type: service
+  lifecycle: production
+  owner: meeting-cluj
